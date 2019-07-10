@@ -1,7 +1,7 @@
 ## Welcome to the La-Finestra-Cultural wiki!
 
 ### Status:
-[Active](http://www.lafinestracultural.com)
+Active ([lafinestracultural.com](http://www.lafinestracultural.com))
 
 ### Framework:
 WordPress, Anchor.fm
