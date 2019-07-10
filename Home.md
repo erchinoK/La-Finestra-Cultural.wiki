@@ -6,6 +6,9 @@
 ### Framework:
 WordPress, Anchor.fm
 
+### Description:
+Podcast about arts, culture and entertainment in Barcelona.
+
 ***
 ### Home:
 ![Website 1](/erchinoK/La-Finestra-Cultural/blob/master/Finestra-1.jpg?raw=true)
